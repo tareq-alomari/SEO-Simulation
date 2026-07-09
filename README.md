@@ -1,5 +1,7 @@
 # Search Engine Simulation
 
+![SEO Simulation](public/screenshot.png)
+
 An interactive, educational web application that visualizes how search engines like Google work — from publishing a website to appearing in search results. **9 auto-advancing stages** with real-time canvas animations, bilingual support (EN/AR), and full SEO controls.
 
 ## Features
